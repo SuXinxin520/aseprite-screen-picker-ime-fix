@@ -1,0 +1,8 @@
+*.tmp
+*.log
+*.user
+*.suo
+__info.json
+__pref.lua
+.DS_Store
+Thumbs.db

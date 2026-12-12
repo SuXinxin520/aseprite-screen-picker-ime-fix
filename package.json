@@ -1,0 +1,28 @@
+{
+  "name": "screen-picker-ime-fix",
+  "displayName": "全屏取色 & 输入法冲突修复",
+  "description": "Windows 全屏取色器（带像素放大镜、多屏/高DPI支持、左键前景/右键背景/中键入调色板）+ 类似 Minecraft IMBlocker 的中文输入法快捷键冲突修复。",
+  "version": "1.1.2",
+  "author": {
+    "name": "Antigravity"
+  },
+  "contributors": [],
+  "license": "MIT",
+  "categories": [
+    "Scripts",
+    "Keys"
+  ],
+  "contributes": {
+    "scripts": [
+      {
+        "path": "./extension.lua"
+      }
+    ],
+    "keys": [
+      {
+        "id": "screen-picker-ime-fix-keys",
+        "path": "./keybindings.aseprite-keys"
+      }
+    ]
+  }
+}

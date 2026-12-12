@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<keyboard version="1">
+  <commands>
+    <key command="ScreenPickerImeFix_PickColor" shortcut="Ctrl+Alt+C" />
+    <key command="ScreenPickerImeFix_AllowChineseOnce" shortcut="Ctrl+Alt+Z" />
+    <key command="ScreenPickerImeFix_ToggleImeFix" shortcut="Ctrl+Alt+M" />
+    <key command="ScreenPickerImeFix_ShowPanel" shortcut="Ctrl+Alt+P" />
+  </commands>
+</keyboard>
